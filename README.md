@@ -34,12 +34,12 @@ A fast and efficient password hashing tool that generates rainbow tables using v
 You can install the required Python libraries using `pip`:
 
 ```bash
-sudo pip install tqdm termcolor hashlib argparse
+python3 -m pip install tqdm termcolor
 ```
 ### Installation
 No fuss installation method
 ```bash
-git clone <my-repository-url> && cd hasher
+git clone https://github.com/EasyHQ/hasher.git && cd hasher
 chmod +x install.sh && ./install.sh
 ```
 
@@ -57,7 +57,7 @@ python hasher.py -w wordlist.txt -o output.txt -t 100 -x sha256
 
 #### If you have installed via the installation script
 ```bash
-hasher w wordlist.txt -o output.txt -t 100 -x sha256 --salt 'mysalt'
+hasher -w wordlist.txt -o output.txt -t 100 -x sha256 --salt 'mysalt'
 # or
 hasher -w wordlist.txt -o output.txt -t 100 -x sha256
 ```
